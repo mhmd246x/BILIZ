@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Example Organization — Public Notice",
+    "publisher": "Example Organization",
+    "published_at": "2026-01-15",
+    "source_type": "Official statement",
+    "url": "https://example.org/notice",
+    "content": "This is a fictional sample notice for demonstrating source registration. It does not describe a real event or organization."
+  },
+  {
+    "title": "Example Research Brief",
+    "publisher": "Sample Research Desk",
+    "published_at": "2026-01-18",
+    "source_type": "Research paper",
+    "url": "https://example.net/research",
+    "content": "This fictional research brief demonstrates how a second source can be connected to a claim. Verify real sources independently and record the original context."
+  }
+]
